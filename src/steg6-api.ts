@@ -9,7 +9,7 @@ export async function hamtaMeny(
     // TODO
     const svar = await fetchFn('data/meny.json')
     if (!svar.ok) {
-        throw new Error(`Servern svarade ${svar.statusText}`)
+        throw new Error(`Servern svarade ${svar.status}`)
     }
     return (await svar.json()) as Ratt[]
 }
