@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "namn": "Lax-bowl",
+    "pris": 129,
+    "kategori": "bowls",
+    "vegetarisk": false,
+    "bild": "images/bowl-lax.svg",
+    "beskrivning": "Marinerad lax, sushiris, avokado och sesam."
+  },
+  {
+    "id": 2,
+    "namn": "Tofu-bowl",
+    "pris": 119,
+    "kategori": "bowls",
+    "vegetarisk": true,
+    "bild": "images/bowl-gron.svg",
+    "beskrivning": "Rökt tofu, edamame, gurka och inlagd rödlök."
+  },
+  {
+    "id": 3,
+    "namn": "Kyckling-bowl",
+    "pris": 125,
+    "kategori": "bowls",
+    "vegetarisk": false,
+    "bild": "images/bowl-lax.svg",
+    "beskrivning": "Teriyaki-kyckling, ris, majs och kimchi."
+  },
+  {
+    "id": 4,
+    "namn": "Falafel-bowl",
+    "pris": 115,
+    "kategori": "bowls",
+    "vegetarisk": true,
+    "bild": "images/bowl-gron.svg",
+    "beskrivning": "Krispig falafel, quinoa, hummus och rostade grönsaker."
+  },
+  {
+    "id": 5,
+    "namn": "Edamame",
+    "pris": 39,
+    "kategori": "tillbehor",
+    "vegetarisk": true,
+    "bild": "images/skal.svg",
+    "beskrivning": "Ångade bönor med flingsalt."
+  },
+  {
+    "id": 6,
+    "namn": "Misosoppa",
+    "pris": 45,
+    "kategori": "tillbehor",
+    "vegetarisk": true,
+    "bild": "images/skal.svg",
+    "beskrivning": "Het buljong med tofu och vårlök."
+  },
+  {
+    "id": 7,
+    "namn": "Kombucha",
+    "pris": 42,
+    "kategori": "dryck",
+    "vegetarisk": true,
+    "bild": "images/glas.svg",
+    "beskrivning": "Hemgjord, med ingefära."
+  },
+  {
+    "id": 8,
+    "namn": "Yuzu-lemonad",
+    "pris": 38,
+    "kategori": "dryck",
+    "vegetarisk": true,
+    "bild": "images/glas.svg",
+    "beskrivning": "Syrlig, kall och lagom söt."
+  }
+]

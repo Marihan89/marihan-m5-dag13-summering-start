@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nordbowl – beställ</title>
+  <link rel="stylesheet" href="stil.css">
+  <script type="module" src="/src/main.ts"></script>
+</head>
+<body>
+  <header>
+    <h1>Nordbowl</h1>
+  </header>
+  <main>
+    <section>
+      <h2>Meny</h2>
+      <div class="filter">
+        <label for="kategori">Kategori</label>
+        <select id="kategori">
+          <option value="alla">Alla</option>
+          <option value="bowls">Bowls</option>
+          <option value="tillbehor">Tillbehör</option>
+          <option value="dryck">Dryck</option>
+        </select>
+        <label><input type="checkbox" id="veg"> Bara vegetariskt</label>
+      </div>
+      <div id="meny" class="meny"></div>
+    </section>
+    <section>
+      <h2>Din korg (<span id="antal">0</span>)</h2>
+      <div id="korg"></div>
+      <div id="status" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+</body>
+</html>
